@@ -1,0 +1,18 @@
+[project]
+name = "quang-science-chatbot"
+version = "0.1.0"
+description = "CLI research assistant powered by Claude and arXiv"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic",
+    "arxiv",
+    "httpx",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+# After `pip install -e .`, this makes `science-chatbot` available as a CLI command.
+science-chatbot = "main:main"
