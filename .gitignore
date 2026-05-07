@@ -1,0 +1,13 @@
+# Environment / secrets
+.env
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/

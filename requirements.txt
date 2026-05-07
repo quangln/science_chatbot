@@ -1,0 +1,4 @@
+anthropic
+arxiv
+httpx
+python-dotenv
